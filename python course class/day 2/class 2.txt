@@ -1,0 +1,41 @@
+Token :- smallest unit of the process
+
+   n=identifer
+   =-operations
+   10=literals
+   if=keywords
+   n=iden
+   %=operations
+ 
+Statement :- a single of code that form in task
+
+       ex-print
+
+Comments :- to readable the code or understand the ci
+
+       these are two types
+               1.single line comments.
+               2.multiple comments.
+
+Variables Rules :- container that is going to store the values.
+         variable constists of upper and lower case and number.
+
+       Rules....
+               1.A-Z,a-z,0-9,_
+               2.A-Z,a-z,_
+               3.Keywords X
+               4.Case Sentence
+Python Data Types :-
+       numeric :-
+               int     : all the numbers.(immutable)
+               float   : represents with decimal number.(immutable)
+               complex : all imaginary number.(immutable)
+       Sequence :-
+               str     : collection of characters(immutable)
+               list    : ordered changeable collection of items(mutable)
+               tuple   : ordered unchangeable collection of items(immutable)
+       maping :-
+               set     : using this {}is defined a set.(mutable,inordered)
+               dict    : empty set (mutable,ordered)
+
+       boolean :- true /false (immutable)

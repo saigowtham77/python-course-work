@@ -1,0 +1,60 @@
+string
+indexing is accessing specific characters
+scilling means accessing the groups of characters
+   
+
+Python 3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+s='python programing'
+s.startswith('py')
+True
+s.endswith('ing')
+True
+s.endswith('end')
+False
+s
+'python programing'
+s.endswith('ed')
+False
+'abc'
+'abc'
+'abc'.isalpha()
+True
+'abc1'.isalpha()
+False
+'abc def'.isalpha()
+False
+'ABCabc'.isalpha()
+True
+'sdfghbmkj'.isalnum()
+True
+'9876543'.isalnum()
+True
+'xjsvdu9876543'.isalnum()
+True
+'xjsvdu _9876543'.isalnum()
+False
+'xfdgh'.isupper()
+False
+'ABC'.isupper()
+True
+'uygf'.islower
+<built-in method islower of str object at 0x000002510DFD9E00>
+'uygf'.islower()
+True
+'hello    world'.isspace()
+False
+'     '.isspace()
+True
+'Abc Bcd Cde'.istitle()
+True
+'my_var'.isidentifier()
+True
+'34567'.isdecimal()
+True
+'7654.546'.isdigit()
+False
+'76546'.isdigit()
+True
+'hgsdtgeruvy'.isdecimal()
+False

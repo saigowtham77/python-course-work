@@ -1,0 +1,11 @@
+looping
+
+
+
+
+for loop : for varaible in sequence
+  
+   statements
+seq : str,list,tuple,set,dict,range
+
+

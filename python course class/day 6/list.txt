@@ -1,0 +1,237 @@
+list
+l=[]
+l=list()
+l=[1,2,3,4,5,6]
+l
+[1, 2, 3, 4, 5, 6]
+type(l)
+<class 'list'>
+id(l)
+2547106368448
+l.append(12)
+l
+[1, 2, 3, 4, 5, 6, 12]
+id(l)
+2547106368448
+l
+[1, 2, 3, 4, 5, 6, 12]
+l=[1,12.3,'str',[1,2,3],3=7j,
+   
+SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?
+l=[1,12.3,'str',[1,2,3],3=7j,(1,2,3),{1:1,2:2},False]
+   
+SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?
+l=[1,12.3,'str',[1,2,3],3+7j,(1,2,3),{1:1,2:2},False]
+   
+l
+   
+[1, 12.3, 'str', [1, 2, 3], (3+7j), (1, 2, 3), {1: 1, 2: 2}, False]
+names  = ['gowtham','srinu','jagadesh','ravichandra','manoj']
+   
+names
+   
+['gowtham', 'srinu', 'jagadesh', 'ravichandra', 'manoj']
+girls = ['kavya','sarayu','anuhya','kavitha']
+   
+names+girls
+   
+['gowtham', 'srinu', 'jagadesh', 'ravichandra', 'manoj', 'kavya', 'sarayu', 'anuhya', 'kavitha']
+names
+   
+['gowtham', 'srinu', 'jagadesh', 'ravichandra', 'manoj']
+names(0)
+   
+Traceback (most recent call last):
+  File "<pyshell#46>", line 1, in <module>
+    names(0)
+TypeError: 'list' object is not callable
+names[0]
+   
+'gowtham'
+names[1]
+   
+'srinu'
+names[2]
+   
+'jagadesh'
+names[3]
+   
+'ravichandra'
+names[4]
+   
+'manoj'
+names[-4]
+   
+'srinu'
+names[-3]
+   
+'jagadesh'
+names[-2]
+   
+'ravichandra'
+names[-1]
+   
+'manoj'
+names[::2}
+   
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '['
+KeyboardInterrupt
+names[::2]
+   
+['gowtham', 'jagadesh', 'manoj']
+KeyboardInterrupt
+names[::-1]
+   
+['manoj', 'ravichandra', 'jagadesh', 'srinu', 'gowtham']
+names[1:4]
+   
+['srinu', 'jagadesh', 'ravichandra']
+names[-2:-5:-1]
+   
+['ravichandra', 'jagadesh', 'srinu']
+'gowtham' in names
+   
+True
+'srinu' in names
+   
+True
+'jagadesh' in names
+   
+True
+'anil' in names
+   
+False
+names
+   
+['gowtham', 'srinu', 'jagadesh', 'ravichandra', 'manoj']
+sorted(names)
+   
+['gowtham', 'jagadesh', 'manoj', 'ravichandra', 'srinu']
+sorted(names,reverse=true)
+   
+Traceback (most recent call last):
+  File "<pyshell#68>", line 1, in <module>
+    sorted(names,reverse=true)
+NameError: name 'true' is not defined. Did you mean: 'True'?
+sorted(names)
+   
+['gowtham', 'jagadesh', 'manoj', 'ravichandra', 'srinu']
+
+sorted(names,reverse=true)
+   
+Traceback (most recent call last):
+  File "<pyshell#71>", line 1, in <module>
+    sorted(names,reverse=true)
+NameError: name 'true' is not defined. Did you mean: 'True'?
+names
+   
+['gowtham', 'srinu', 'jagadesh', 'ravichandra', 'manoj']
+names[1]
+   
+'srinu'
+name[3]
+   
+Traceback (most recent call last):
+  File "<pyshell#74>", line 1, in <module>
+    name[3]
+NameError: name 'name' is not defined. Did you mean: 'names'?
+names[3]
+   
+'ravichandra'
+names
+   
+['gowtham', 'srinu', 'jagadesh', 'ravichandra', 'manoj']
+names.append('gowtham')
+   
+names
+   
+['gowtham', 'srinu', 'jagadesh', 'ravichandra', 'manoj', 'gowtham']
+names.append('ravi')
+   
+names
+   
+['gowtham', 'srinu', 'jagadesh', 'ravichandra', 'manoj', 'gowtham', 'ravi']
+names(1,'mahadev')
+   
+Traceback (most recent call last):
+  File "<pyshell#81>", line 1, in <module>
+    names(1,'mahadev')
+TypeError: 'list' object is not callable
+names.insert(1,'mahadev')
+   
+names
+   
+['gowtham', 'mahadev', 'srinu', 'jagadesh', 'ravichandra', 'manoj', 'gowtham', 'ravi']
+names.extend([kavya','sarayu','anuhya','kavitha']
+              
+SyntaxError: unterminated string literal (detected at line 1)
+names.extend([kavya','sarayu','anuhya','kavitha']
+              
+SyntaxError: unterminated string literal (detected at line 1)
+names.pop(0)
+              
+'gowtham'
+names.remove('chaitanya')
+              
+Traceback (most recent call last):
+  File "<pyshell#87>", line 1, in <module>
+    names.remove('chaitanya')
+ValueError: list.remove(x): x not in list
+names.remove('manoj')
+              
+names
+              
+['mahadev', 'srinu', 'jagadesh', 'ravichandra', 'gowtham', 'ravi']
+del names[3]
+              
+names
+              
+['mahadev', 'srinu', 'jagadesh', 'gowtham', 'ravi']
+names.clear()
+              
+names
+              
+[]
+l=[1,2,3,4,5,6,5,4,3,2,1,3,4]
+              
+l.index(3)
+              
+2
+l.count(1)
+              
+2
+l.count(4)
+              
+3
+l.index(10)
+              
+Traceback (most recent call last):
+  File "<pyshell#98>", line 1, in <module>
+    l.index(10)
+ValueError: list.index(x): x not in list
+l=[1,2,3]
+              
+m=l
+              
+m
+              
+[1, 2, 3]
+m.append(4)
+              
+m
+              
+[1, 2, 3, 4]
+l
+              
+[1, 2, 3, 4]
+n=l.copy()
+              
+n.append(10)
+              
+n
+              
+[1, 2, 3, 4, 10]
+l
+              
+[1, 2, 3, 4]
+
